@@ -1,0 +1,24 @@
+2026-02-27 16:08:05,262 - INFO - Job started
+2026-02-27 16:08:05,267 - INFO - Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-02-27 16:08:05,269 - ERROR - Job failed: Input CSV file not found
+2026-02-27 16:08:44,840 - INFO - Job started
+2026-02-27 16:08:44,841 - INFO - Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-02-27 16:08:44,865 - ERROR - Job failed: Missing required column: close
+2026-02-27 16:09:22,656 - INFO - Job started
+2026-02-27 16:09:22,657 - INFO - Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-02-27 16:09:22,678 - ERROR - Job failed: Missing required column: close
+2026-02-27 16:16:26,029 - INFO - Job started
+2026-02-27 16:16:26,033 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-27 16:16:26,079 - ERROR - Job failed: Missing required column: close
+2026-02-27 16:16:26,079 - INFO - Latency before failure: 47 ms
+2026-02-27 16:19:35,631 - INFO - Job started
+2026-02-27 16:19:35,633 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-27 16:19:35,668 - ERROR - Job failed: Missing required column: close. Found columns: ['timestamp,open,high,low,close,volume_btc,volume_usd']
+2026-02-27 16:19:35,668 - INFO - Latency before failure: 35 ms
+2026-02-27 16:21:22,580 - INFO - Job started
+2026-02-27 16:21:22,583 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-27 16:21:22,615 - INFO - Rows loaded: 10000
+2026-02-27 16:21:22,620 - INFO - Computing rolling mean
+2026-02-27 16:21:22,625 - INFO - Generating signal
+2026-02-27 16:21:22,635 - INFO - Metrics summary: {'version': 'v1', 'rows_processed': 9996, 'metric': 'signal_rate', 'value': 0.4991, 'latency_ms': 53, 'seed': 42, 'status': 'success'}
+2026-02-27 16:21:22,636 - INFO - Job completed successfully
